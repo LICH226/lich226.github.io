@@ -42,6 +42,50 @@ svg {
 [data-theme="dark"] .moon, [data-theme="light"] .sun { display: none; }
 body.theme-luka .site-tagline strong { color: var(--luka-heading); }
 #about p { text-wrap: pretty; }
+.advisor { font-weight: 600; white-space: nowrap; }
+.internships {
+  display: grid;
+  gap: 19px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.internships li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 3px 16px;
+  break-inside: avoid;
+}
+.internships h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 0 12px;
+  flex-wrap: wrap;
+  margin: 0;
+  font-size: 18px;
+  font-weight: 620;
+  letter-spacing: -.02em;
+  line-height: 1.45;
+}
+.internships span {
+  color: var(--luka-secondary);
+  font-size: 14px;
+  font-weight: 450;
+  letter-spacing: normal;
+}
+.internships .dates { font-variant-numeric: tabular-nums; }
+.internships p {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+@media (max-width: 520px) {
+  .internships li { grid-template-columns: 1fr; gap: 2px; }
+  .internships p { margin-top: 3px; }
+}
 article {
   display: grid;
   grid-template-columns: minmax(0, 29%) minmax(0, 1fr);
