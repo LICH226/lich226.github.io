@@ -1,4 +1,4 @@
-# LICH · Visual Research
+# LICH
 
 [Academic homepage](https://lich226.github.io/) for work on video generation and world models. GitHub Pages publishes this static site from the root of `main`. There is no build step.
 
